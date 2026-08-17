@@ -1,3 +1,15 @@
+# v0.0.2 (Mon Aug 17 2026)
+
+#### ⚠️ Pushed to `main`
+
+- God's upgrade ([@lil-ayushg](https://github.com/lil-ayushg))
+
+#### Authors: 1
+
+- [@lil-ayushg](https://github.com/lil-ayushg)
+
+---
+
 # v0.0.1 (Mon Aug 17 2026)
 
 :tada: This release contains work from a new contributor! :tada:
